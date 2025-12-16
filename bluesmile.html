@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blue Smile — Développement mobile & web</title>
+    <meta
+      name="description"
+      content="Blue Smile — entreprise de développement d’applications mobiles et web (Sacha Chuzeville-Poulet)."
+    />
+    <style>
+      :root {
+        --bg: #ffffff;
+        --card: #f8fafc;
+        --text: #0f172a;
+        --muted: #475569;
+        --border: #e2e8f0;
+        --accent: #2563eb;
+        --accent2: #0ea5e9;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji",
+          "Segoe UI Emoji";
+        background: radial-gradient(1200px 600px at 20% -10%, #e0f2fe 0%, transparent 60%),
+                    radial-gradient(900px 500px at 90% 10%, #dbeafe 0%, transparent 55%),
+                    var(--bg);
+        color: var(--text);
+      }
+      a { color: var(--accent); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      .wrap {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 28px 16px 60px;
+      }
+      header {
+        padding: 22px 18px;
+        border: 1px solid var(--border);
+        background: rgba(255,255,255,0.8);
+        backdrop-filter: blur(8px);
+        border-radius: 18px;
+      }
+      .top {
+        display: flex;
+        gap: 16px;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+      }
+      .brand {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+      }
+      .logo {
+        width: 48px;
+        height: 48px;
+        border-radius: 14px;
+        display: grid;
+        place-items: center;
+        background: linear-gradient(135deg, var(--accent), var(--accent2));
+        color: #fff;
+        font-weight: 800;
+        letter-spacing: 0.5px;
+        box-shadow: 0 10px 30px rgba(37, 99, 235, 0.25);
+      }
+      h1 {
+        margin: 0;
+        font-size: 22px;
+        line-height: 1.15;
+      }
+      .subtitle {
+        margin: 6px 0 0;
+        color: var(--muted);
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 12px;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        background: #fff;
+        color: var(--muted);
+        font-size: 14px;
+      }
+      .grid {
+        margin-top: 16px;
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        gap: 14px;
+      }
+      .card {
+        grid-column: span 12;
+        border: 1px solid var(--border);
+        background: rgba(255,255,255,0.85);
+        border-radius: 18px;
+        padding: 18px;
+      }
+      @media (min-width: 760px) {
+        .card.half { grid-column: span 6; }
+      }
+      h2 {
+        margin: 0 0 10px;
+        font-size: 18px;
+      }
+      p { margin: 0 0 10px; color: var(--muted); line-height: 1.6; }
+      ul {
+        margin: 0;
+        padding-left: 18px;
+        color: var(--muted);
+        line-height: 1.7;
+      }
+      .kv {
+        display: grid;
+        gap: 8px;
+        margin-top: 10px;
+      }
+      .kv div {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      .k {
+        min-width: 140px;
+        font-weight: 600;
+        color: var(--text);
+      }
+      .pill {
+        display: inline-block;
+        padding: 7px 10px;
+        border-radius: 999px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        color: var(--muted);
+        font-size: 13px;
+      }
+      footer {
+        margin-top: 18px;
+        text-align: center;
+        color: var(--muted);
+        font-size: 13px;
+      }
+      .cta {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-top: 10px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px 12px;
+        border-radius: 12px;
+        border: 1px solid var(--border);
+        background: #fff;
+        color: var(--text);
+        font-weight: 600;
+        font-size: 14px;
+      }
+      .btn.primary {
+        border-color: transparent;
+        background: linear-gradient(135deg, var(--accent), var(--accent2));
+        color: #fff;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="top">
+          <div class="brand">
+            <div class="logo">BS</div>
+            <div>
+              <h1>Blue Smile</h1>
+              <div class="subtitle">Développement d’applications <strong>mobiles</strong> & <strong>web</strong></div>
+            </div>
+          </div>
+
+          <div class="badge">📍 France · ✉️ <a href="mailto:sacha.chuzeville.dev@gmail.com">sacha.chuzeville.dev@gmail.com</a></div>
+        </div>
+
+        <div class="cta">
+          <a class="btn primary" href="mailto:sacha.chuzeville.dev@gmail.com">Me contacter</a>
+          <!-- Remplace le lien ci-dessous par ton URL GitHub Pages de confidentialité si besoin -->
+          <a class="btn" href="./privacy.html">Politique de confidentialité</a>
+        </div>
+      </header>
+
+      <div class="grid">
+        <section class="card half">
+          <h2>À propos</h2>
+          <p>
+            Blue Smile est une activité de développement réalisée par <strong>Sacha Chuzeville-Poulet</strong>.
+            Conception et réalisation d’applications mobiles (Android / iOS) et de solutions web.
+          </p>
+          <div class="kv">
+            <div><span class="k">Nom commercial</span><span class="pill">Blue Smile</span></div>
+            <div><span class="k">Responsable</span><span class="pill">Sacha Chuzeville-Poulet</span></div>
+            <div><span class="k">Email</span><span class="pill"><a href="mailto:sacha.chuzeville.dev@gmail.com">sacha.chuzeville.dev@gmail.com</a></span></div>
+          </div>
+        </section>
+
+        <section class="card half">
+          <h2>Services</h2>
+          <ul>
+            <li>Développement d’applications mobiles (Flutter / Android / iOS)</li>
+            <li>Développement web (API, dashboards, sites & back-office)</li>
+            <li>Maintenance, évolution, correctifs et accompagnement au déploiement</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>Application : L’Enchère</h2>
+          <p>
+            <strong>L’Enchère</strong> est une application d’enchères rapides entre particuliers.
+            Les utilisateurs peuvent publier des annonces, enchérir et suivre le déroulement des enchères.
+          </p>
+          <p style="margin-bottom: 0;">
+            Pour toute question ou demande d’assistance : <a href="mailto:sacha.chuzeville.dev@gmail.com">sacha.chuzeville.dev@gmail.com</a>
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>Mentions</h2>
+          <p style="margin-bottom: 0;">
+            Cette page sert de vitrine et de contact pour l’activité Blue Smile et l’application L’Enchère.
+          </p>
+        </section>
+      </div>
+
+      <footer>
+        © <span id="y"></span> Blue Smile — Sacha Chuzeville-Poulet
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
